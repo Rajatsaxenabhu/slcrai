@@ -14,15 +14,7 @@ router = APIRouter()
 @router.get("/ready",status_code=status.HTTP_200_OK)
 @validate
 async def ready():
-    user_model = UserModel()
-    resp = await get_api(f"{Settings().LLM_URL}/v1/models", timeout=5.0)
-    session = await user_model.add_session(resp)
-
-    return {
-        "status": "ready",
-        "vllm": "ready",
-        **session,
-    }
+    pass
 
 
 @router.post("/upload_data_chunk",status_code=status.HTTP_201_CREATED)
