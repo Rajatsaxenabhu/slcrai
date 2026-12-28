@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.env
+
+# Logs
+logs/
+*.log
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+*.tsbuildinfo
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Runtime data (uploads, chunks, generated outputs)
+backend/temp/
+backend/media/
+backend/logs/
+
+# Local databases (e.g. LangGraph checkpoints)
+*.db
+*.sqlite
+*.sqlite3
+
+# Geospatial data
+*.tif
+*.tiff
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.geojson
+
+# GEE service account keys
+gee-key*.json
+backend/server/geemcp/credentials
+
+# local secrets
+backend/fastdb.txt
+
+# HEC-RAS runtime data
+backend/storage/
+
+# HEC-RAS result and DSS files
+*.hdf
+*.dss
+
+# local model weights and vector store
+backend/models/
+qdrant_storage/
+
+# backups and archives
+*.tar.gz
+*.zip

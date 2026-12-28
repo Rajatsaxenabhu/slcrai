@@ -1,0 +1,15 @@
+.venv
+venv
+**/__pycache__/
+**/*.pyc
+.git
+# secrets
+**/*.env
+**/.env*
+server/geemcp/credentials
+gee-key*.json
+# runtime data
+logs/
+temp/
+media/
+storage/

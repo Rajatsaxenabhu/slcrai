@@ -1,0 +1,25 @@
+REDIS_USERNAME=default
+REDIS_PASSWORD=
+REDIS_PORT=6379
+REDIS_HOST=redis
+
+POSTGRES_USER=admin
+POSTGRES_PASSWORD=
+POSTGRES_DB=genai
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+
+LLM_URL=http://vllm:8000
+TAVILY_API_KEY=
+TEMP_DIR= /home/app/temp
+LLM_MODEL="qwen3-8b"
+
+LANGSMITH_TRACING=true
+LANGSMITH_ENDPOINT=https://api.smith.langchain.com
+LANGSMITH_API_KEY=
+LANGSMITH_PROJECT="geoagent"
+
+HECRAS_PROJECT_ROOT=/home/app/storage/projects
+HECRAS_UPLOAD_ROOT=/home/app/storage/uploads
+HECRAS_OUTPUT_ROOT=/home/app/storage/outputs
+HECRAS_LOG_ROOT=/home/app/storage/logs
