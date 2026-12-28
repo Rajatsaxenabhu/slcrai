@@ -1,25 +1,59 @@
 REDIS_USERNAME=default
-REDIS_PASSWORD=
+REDIS_PASSWORD=your_secure_password
 REDIS_PORT=6379
 REDIS_HOST=redis
 
 POSTGRES_USER=admin
-POSTGRES_PASSWORD=
+POSTGRES_PASSWORD=admin
 POSTGRES_DB=genai
 POSTGRES_HOST=postgres
 POSTGRES_PORT=5432
 
 LLM_URL=http://vllm:8000
-TAVILY_API_KEY=
+TAVILY_API_KEY="<your-key>"
 TEMP_DIR= /home/app/temp
 LLM_MODEL="qwen3-8b"
 
 LANGSMITH_TRACING=true
 LANGSMITH_ENDPOINT=https://api.smith.langchain.com
-LANGSMITH_API_KEY=
+LANGSMITH_API_KEY="<your-key>"
 LANGSMITH_PROJECT="geoagent"
+
+
+# ==========================================
+# HEC-RAS CONFIGURATION
+# ==========================================
+
+HECRAS_VERSION=6.6
 
 HECRAS_PROJECT_ROOT=/home/app/storage/projects
 HECRAS_UPLOAD_ROOT=/home/app/storage/uploads
 HECRAS_OUTPUT_ROOT=/home/app/storage/outputs
 HECRAS_LOG_ROOT=/home/app/storage/logs
+HECRAS_TEMP_ROOT=/home/app/temp
+
+# RAS Commander
+RAS_COMMANDER_ENABLED=true
+
+# Simulation execution
+HECRAS_EXECUTION_MODE=windows_worker
+HECRAS_WINDOWS_WORKER_ENABLED=true
+HECRAS_WINDOWS_WORKER_URL=http://windows-worker:8001
+
+# Project configuration
+HECRAS_DEFAULT_UNITS=SI
+HECRAS_DEFAULT_FLOW_TYPE=unsteady
+
+# Safety
+HECRAS_READ_ONLY=false
+HECRAS_REQUIRE_ENGINEER_APPROVAL=true
+HECRAS_CREATE_PROJECT_BACKUP=true
+
+# Processing
+HECRAS_MAX_UPLOAD_SIZE_MB=2048
+HECRAS_JOB_TIMEOUT_SECONDS=3600
+
+# MCP
+HECRAS_MCP_ENABLED=true
+HECRAS_MCP_TRANSPORT=streamable-http
+HECRAS_MCP_PATH=/mcp

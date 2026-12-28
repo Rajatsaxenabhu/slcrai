@@ -77,6 +77,8 @@ backend/fastdb.txt
 
 # HEC-RAS runtime data
 backend/storage/
+backend/.cache/
+backend/.nv/
 
 # HEC-RAS result and DSS files
 *.hdf

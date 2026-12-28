@@ -5,7 +5,7 @@ from server.geemcp import tools
 
 def main():
 
-    initialize_gee()
+    # initialize_gee()
     logger.info("initialize GEE ")
     logger.info("Starting GEE MCP server over stdio")
     mcp.run()
